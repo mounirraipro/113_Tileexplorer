@@ -1,0 +1,373 @@
+{
+  "name": "Tile Explorer",
+  "domain": "tileexplorer.org",
+  "slug": "tileexplorer",
+  "genre": "Puzzle",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/weqtcvcjfb2dv283oqftbxvhmybd9rye/",
+  "embedSource": "GameMonetize - Tile Match Puzzle Game",
+  "seo": {
+    "title": "Tile Explorer Online - Free Tile Matching Puzzle",
+    "description": "Play Tile Explorer online free. Match tiles, clear layouts, and enjoy a calm browser puzzle game with no download or account.",
+    "keywords": [
+      "Tile Explorer",
+      "Tile Explorer online",
+      "Tile Explorer free",
+      "free online game",
+      "browser game",
+      "puzzle game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play Tile Explorer online",
+    "heroSubtitle": "A relaxed tile matching puzzle that rewards careful scanning and steady choices.",
+    "lede": "Tile Explorer is a free browser puzzle about finding useful tile matches and clearing the board without rushing. It is easy to start, but the best scores come from patience and clean pattern reading.",
+    "stats": [
+      {
+        "value": "Free",
+        "label": "Browser Play"
+      },
+      {
+        "value": "0",
+        "label": "Downloads"
+      },
+      {
+        "value": "1",
+        "label": "Playable Route"
+      },
+      {
+        "value": "Quick",
+        "label": "Sessions"
+      }
+    ],
+    "about": {
+      "kicker": "Tile puzzle",
+      "headline": "A calm matching game built around observation and simple decisions.",
+      "paragraph1": "Tile Explorer asks you to look across the board, find tiles that can work together, and keep the layout open for the next move. The rules are approachable, but careless matches can leave awkward pieces behind.",
+      "paragraph2": "Because each round is short, it works well for quick breaks. You can play a level, learn from the layout, and return with a better eye for useful matches and blocked spaces."
+    },
+    "howToPlay": {
+      "headline": "How to play Tile Explorer",
+      "subheading": "Start with the basics, then improve one small decision at a time."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Go to the Play page and let the browser game load through the local wrapper."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the First Screen",
+        "desc": "Take a few seconds to understand the objective, layout, and safe choices before acting."
+      },
+      {
+        "icon": "hand",
+        "title": "Use Simple Controls",
+        "desc": "Play with mouse, trackpad, or touch depending on your device and the game prompt."
+      },
+      {
+        "icon": "target",
+        "title": "Make Cleaner Decisions",
+        "desc": "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+      },
+      {
+        "icon": "refresh",
+        "title": "Replay and Improve",
+        "desc": "Short sessions make it easy to retry, notice patterns, and play better next time."
+      }
+    ],
+    "categories": [
+      {
+        "name": "First Matches",
+        "icon": "star",
+        "color": "#0f766e",
+        "bg": "#ccfbf1",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Open Layouts",
+        "icon": "target",
+        "color": "#2563eb",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Combo Planning",
+        "icon": "zap",
+        "color": "#d97706",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Hard Boards",
+        "icon": "trophy",
+        "color": "#7c3aed",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Calm Clears",
+        "icon": "crown",
+        "color": "#dc2626",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Relaxed tile matching",
+        "desc": "The rules are easy to understand, so you can focus on the next good decision instead of menus."
+      },
+      {
+        "icon": "target",
+        "title": "Pattern recognition",
+        "desc": "Success comes from spotting useful patterns and avoiding choices that create problems later."
+      },
+      {
+        "icon": "device",
+        "title": "Quick play sessions",
+        "desc": "Rounds load in the browser and work well for short breaks or longer practice sessions."
+      },
+      {
+        "icon": "shield",
+        "title": "Touch and mouse play",
+        "desc": "The game page is designed for common desktop, tablet, and mobile browsers."
+      },
+      {
+        "icon": "refresh",
+        "title": "Clear family-safe copy",
+        "desc": "The copy avoids misleading download claims, official ownership language, and exaggerated promises."
+      },
+      {
+        "icon": "gauge",
+        "title": "Replayable boards",
+        "desc": "Replay value comes from cleaner choices, better timing, and learning from each attempt."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Tile Explorer?",
+        "a": "Tile Explorer is a free browser puzzle game that runs through the local /game/index.html route on this site."
+      },
+      {
+        "q": "Is Tile Explorer free to play?",
+        "a": "Yes. The game page is free to open in a modern browser, with no account or download required."
+      },
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. Open the Play page and the game loads inside the browser iframe wrapper."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "The page is responsive, and the embedded game is intended for browser play on common desktop and mobile devices."
+      },
+      {
+        "q": "Is this an official app page?",
+        "a": "No. This is an independent browser play page that embeds a free web game source."
+      },
+      {
+        "q": "What is the best beginner tip?",
+        "a": "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+      }
+    ],
+    "cta": {
+      "headline": "Play Tile Explorer in your browser.",
+      "subtext": "No signup, no install, and no pressure to download an app."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open Tile Explorer",
+        "desc": "Visit the Play page and wait for the game frame to load."
+      },
+      {
+        "title": "Learn the Controls",
+        "desc": "Use the first few moments to understand the buttons, taps, or movement pattern."
+      },
+      {
+        "title": "Play a Clean Round",
+        "desc": "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "What is Tile Explorer?",
+        "a": "Tile Explorer is a free browser puzzle game that runs through the local /game/index.html route on this site."
+      },
+      {
+        "q": "Is Tile Explorer free to play?",
+        "a": "Yes. The game page is free to open in a modern browser, with no account or download required."
+      },
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. Open the Play page and the game loads inside the browser iframe wrapper."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "The page is responsive, and the embedded game is intended for browser play on common desktop and mobile devices."
+      },
+      {
+        "q": "Is this an official app page?",
+        "a": "No. This is an independent browser play page that embeds a free web game source."
+      },
+      {
+        "q": "What is the best beginner tip?",
+        "a": "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+      },
+      {
+        "q": "Can I play offline?",
+        "a": "An internet connection is needed to load the site and the embedded game source."
+      },
+      {
+        "q": "Is progress saved?",
+        "a": "Any progress behavior depends on the embedded game and browser storage. Clearing browser data may remove local progress."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Tile Explorer is designed for quick browser play, but better results come from reading the situation before acting. The core loop is tile matching. Scan the board, choose pairs or groups that help open the layout, and avoid moves that leave key pieces blocked for later.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Load the Play page and let the frame settle before interacting."
+      },
+      {
+        "title": "Understand the Goal",
+        "desc": "Read the first screen or board state so your early choices have context."
+      },
+      {
+        "title": "Make the First Clean Move",
+        "desc": "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+      }
+    ],
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "The core loop is tile matching. Scan the board, choose pairs or groups that help open the layout, and avoid moves that leave key pieces blocked for later."
+    },
+    "difficultyProgression": "The first layouts are generous and easy to read. Later boards become tighter, with more visual noise and fewer obvious matches, so planning ahead matters more.",
+    "tips": [
+      {
+        "title": "Scan before acting",
+        "desc": "A quick read prevents many avoidable mistakes."
+      },
+      {
+        "title": "Protect open space",
+        "desc": "Avoid choices that close off useful options too early."
+      },
+      {
+        "title": "Use restarts well",
+        "desc": "A restart is useful when it teaches you what to change."
+      },
+      {
+        "title": "Play short sessions",
+        "desc": "Brief focused attempts are often better than tired repeat runs."
+      },
+      {
+        "title": "Ignore risky shortcuts",
+        "desc": "A safe, steady decision usually beats a flashy move with poor odds."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides & Strategy",
+    "subheading": "Practical advice for playing Tile Explorer with more control.",
+    "introParagraph": "These guides focus on simple, useful habits: reading the screen, avoiding rushed choices, and making each retry more informed than the last.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Tile Explorer",
+        "excerpt": "Learn the basic rhythm of Tile Explorer, from loading the game to making your first cleaner decisions.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "map",
+        "sections": [
+          {
+            "heading": "What Is Tile Explorer?",
+            "paragraphs": [
+              "Tile Explorer is a free browser puzzle about finding useful tile matches and clearing the board without rushing. It is easy to start, but the best scores come from patience and clean pattern reading.",
+              "Tile Explorer asks you to look across the board, find tiles that can work together, and keep the layout open for the next move. The rules are approachable, but careless matches can leave awkward pieces behind."
+            ]
+          },
+          {
+            "heading": "How to Open the Game",
+            "paragraphs": [
+              "Open the Play page and wait for the embedded frame to finish loading. There is no app installer, account gate, or extra software step.",
+              "Use a current browser and keep the tab active while the game starts. If the frame does not appear immediately, refresh once after your connection settles."
+            ]
+          },
+          {
+            "heading": "Your First Five Minutes",
+            "paragraphs": [
+              "Treat the first run as a learning round. Look for the main objective, test the controls, and notice which decisions create trouble.",
+              "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "tips-and-tricks",
+        "title": "Practical Tips for Tile Explorer",
+        "excerpt": "Simple habits that help you play with more control and fewer wasted attempts.",
+        "category": "Strategy",
+        "readTime": "6 min read",
+        "date": "2026-01-05",
+        "icon": "lightbulb",
+        "sections": [
+          {
+            "heading": "Slow Down at the Start",
+            "paragraphs": [
+              "Most mistakes happen before the player has read the board or screen properly. A short pause gives you enough context to make a better first move.",
+              "This does not mean playing slowly forever. It means starting with a clear read so later decisions can become faster and cleaner."
+            ]
+          },
+          {
+            "heading": "Learn From Restarts",
+            "paragraphs": [
+              "A failed attempt is useful when you can name what went wrong. Did you rush, miss a safe option, or move into a crowded area too early?",
+              "Use that answer on the next run. Small corrections add up quickly in short browser games."
+            ]
+          },
+          {
+            "heading": "Build a Repeatable Routine",
+            "paragraphs": [
+              "Scan first, act second, then adjust. That routine works across easy and difficult rounds because it keeps you from relying on random guesses.",
+              "Match obvious free tiles first, but keep an eye on pieces that may become trapped if you clear the wrong pair."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "safe-browser-play",
+        "title": "Safe Browser Play Notes for Tile Explorer",
+        "excerpt": "What players and parents should know about browser play, downloads, and healthy sessions.",
+        "category": "Safety",
+        "readTime": "4 min read",
+        "date": "2026-01-10",
+        "icon": "shield",
+        "sections": [
+          {
+            "heading": "No Download Needed",
+            "paragraphs": [
+              "The game is presented through a browser iframe wrapper, so there is no need to install an app from this site.",
+              "As with any web game, use a current browser and avoid third-party prompts that ask for unnecessary downloads."
+            ]
+          },
+          {
+            "heading": "Keep Sessions Balanced",
+            "paragraphs": [
+              "Short sessions are usually the best fit. They make the game fun without turning a quick break into a long distraction.",
+              "For younger players, adults can set a time limit and check that the page remains focused on the game itself."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
